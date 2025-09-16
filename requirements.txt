@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+spotipy
+qdrant-client
+sentence-transformers
+pandas
+numpy
